@@ -1,0 +1,29 @@
+.item {
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(15, 23, 42, 0.88);
+}
+
+.item .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: rgba(56, 189, 248, 0.18);
+  color: #38bdf8;
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.item h3 {
+  margin: 0 0 12px;
+}
+
+.item p {
+  margin: 0;
+  color: #cbd5e1;
+  line-height: 1.6;
+}

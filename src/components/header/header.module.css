@@ -1,0 +1,35 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 24px;
+  background: #0f172a;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.header a {
+  color: #d1d5db;
+  padding: 8px 12px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.header a:hover,
+.header a:focus-visible {
+  background: rgba(56, 189, 248, 0.14);
+  color: #93c5fd;
+}
+
+
+.header h2 {
+  color: #eef2ff;
+  margin: 0;
+}
