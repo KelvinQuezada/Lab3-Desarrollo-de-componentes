@@ -1,7 +1,8 @@
-﻿const BASE_URL = "https://rickandmortyapi.com/api";
+﻿const API_URL = import.meta.env.VIT_API_URL || "https://rickandmortyapi.com/api";
+const BASE_URL = API_URL;
 
 export async function getPersonajes(pagina = 1) {
-  const res = await fetch(`${BASE_URL}/character?page=${pagina}`);
+  const res = await fetch(`${API_URL}/character?page=${pagina}`);
   if (!res.ok) {
     throw new Error("Error al obtener personajes");
   }
@@ -11,7 +12,7 @@ export async function getPersonajes(pagina = 1) {
 export const obtenerPersonajes = getPersonajes;
 
 export async function getPersonaje(id) {
-  const res = await fetch(`${BASE_URL}/character/${id}`);
+  const res = await fetch(`${API_URL}/character/${id}`);
   if (!res.ok) {
     throw new Error("Error al obtener personaje");
   }
@@ -19,7 +20,7 @@ export async function getPersonaje(id) {
 }
 
 export async function getEpisodios(pagina = 1) {
-  const res = await fetch(`${BASE_URL}/episode?page=${pagina}`);
+  const res = await fetch(`${API_URL}/episode?page=${pagina}`);
   if (!res.ok) {
     throw new Error("Error al obtener episodios");
   }
@@ -27,7 +28,7 @@ export async function getEpisodios(pagina = 1) {
 }
 
 export async function getEpisodio(id) {
-  const res = await fetch(`${BASE_URL}/episode/${id}`);
+  const res = await fetch(`${API_URL}/episode/${id}`);
   if (!res.ok) {
     throw new Error("Error al obtener episodio");
   }
@@ -35,7 +36,7 @@ export async function getEpisodio(id) {
 }
 
 export async function getUbicaciones(pagina = 1) {
-  const res = await fetch(`${BASE_URL}/location?page=${pagina}`);
+  const res = await fetch(`${API_URL}/location?page=${pagina}`);
   if (!res.ok) {
     throw new Error("Error al obtener ubicaciones");
   }
@@ -43,7 +44,7 @@ export async function getUbicaciones(pagina = 1) {
 }
 
 export async function getUbicacion(id) {
-  const res = await fetch(`${BASE_URL}/location/${id}`);
+  const res = await fetch(`${API_URL}/location/${id}`);
   if (!res.ok) {
     throw new Error("Error al obtener ubicación");
   }
